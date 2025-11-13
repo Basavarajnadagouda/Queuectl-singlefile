@@ -1,0 +1,9 @@
+# .gitignore
+__pycache__/
+*.pyc
+*.db
+.vscode/
+.env
+.DS_Store
+queuectl.worker.pid
+queuectl.worker.stop
